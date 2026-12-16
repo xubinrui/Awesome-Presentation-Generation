@@ -180,6 +180,7 @@ New to the field? Start with the [**taxonomy guide**](docs/taxonomy.md) for a ma
 | [SlideDeck AI](https://github.com/barun-saha/slide-deck-ai) | Topic / PDF | PPTX | Multi-provider (Gemini/OpenAI/Azure/Anthropic) deck co-creation, with offline Ollama mode | [💻](https://github.com/barun-saha/slide-deck-ai) |
 | [PPT Master](https://github.com/hugohe3/ppt-master) | Doc / PDF / URL / Markdown | PPTX | Native editable PPTX with real shapes, animations, charts (not images); supports Claude/GPT/Gemini; works as IDE skill | [💻](https://github.com/hugohe3/ppt-master) |
 | [Slides Generator (ai-forever)](https://github.com/ai-forever/slides_generator) | Text prompt | PPTX | End-to-end framework from Sber AI; GigaChat text + Kandinsky images; modular architecture | [💻](https://github.com/ai-forever/slides_generator) |
+| [Orkas](https://github.com/Orkas-AI/Orkas) | Notes · briefs · reports | Editable PPTX | Desktop workspace with a built-in PptMaker that returns a deck, outline, and slide review notes | [💻](https://github.com/Orkas-AI/Orkas) [🌐](https://orkas.ai/agents/ppt-maker/?source=gh_xubinrui_ppt&lang=en) |
 
 ### Slide Authoring Frameworks
 
